@@ -102,7 +102,7 @@ namespace Functions
                 Console.WriteLine($"Количество слов: {CounterWords(sentence)}");
                 Console.WriteLine($"Символов без пробелов: {CountSymbolsWithoutSpaces(sentence)}");
                 Console.WriteLine($"Уникальных слов: {CountUniqueWords(sentence)}");
-                Console.WriteLine($"Тон текста: {DetermineTextTone(sentence)}\n");
+                Console.WriteLine($"Тональность текста: {DetermineTextTone(sentence)}\n");
             }
         }
     }
